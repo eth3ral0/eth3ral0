@@ -1,4 +1,6 @@
-<img src="https://github.com/eth3ral0/eth3ral0/blob/main/assets/GITHUBBANNER.gif" />
+<p align="center">
+  <img src="https://github.com/eth3ral0/eth3ral0/blob/main/assets/GITHUBBANNER.gif" alt="animated"/>
+</p>
 
 ## Hi !👋 I'm Yass
 
